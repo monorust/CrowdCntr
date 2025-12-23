@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-socketio
+redis
+httpx
+python-dotenv
+aioredis
+scikit-learn
+numpy
+python-socketio[client]
+aiohttp
